@@ -15,11 +15,7 @@
 
 **Progress: Client-side complete with script-complete.js linked to dashboard.html. Backend APIs needed for /friends /items /summary**
 
-## Dependent Files
-- src/main/resources/static/script.js (main)
-- src/main/resources/static/dashboard.html (add displays)
-- src/main/java/splint/splint_equal/service/ExpenseService.java (add GET summary)
-- src/main/java/splint/splint_equal/controller/ExpenseController.java (add /expenses/{id}/summary)
-
-Approve plan before edits?
-
+## Deployment Status
+- [x] Pushed full project to https://github.com/anusha-j-aradhya/splint_dep main branch
+- [ ] Backend APIs for friends/items/summary
+- [ ] Full integration test
